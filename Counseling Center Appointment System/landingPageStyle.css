@@ -1,0 +1,173 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+
+}
+
+body {
+    Background-color: #f4f7fb;
+    Color: #333;
+
+    header {
+        Background-color: #0056b3;
+        Color: white;
+        Padding: 20px;
+        Text-align: center;
+
+        h1 {
+            Margin: 0;
+            Font-size: 2.5rem;
+
+            p {
+                Margin: 5px 0 0;
+                Font-size: 1.2rem;
+            }
+        }
+    }
+
+    nav {
+        Display: flex;
+        Justify-content: center;
+        Gap: 20px;
+        Background: #003d80;
+        Padding: 10px;
+
+        a {
+            Color: white;
+            Text-decoration: none;
+            Font-weight: bold;
+        }
+
+        a:hover {
+            Text-decoration: underline;
+        }
+    }
+
+    .hero {
+        Text-align: center;
+        Padding: 60px 20px;
+        Background: linear-gradient(rgba(0, 0, 50, 0.5), rgba(0, 0, 50, 0.5)), url(images/Mindful+Living+Counseling+Website.webp) no-repeat center/cover;
+        Color: white;
+
+        h2 {
+            Font-size: 2.5rem;
+            Margin-bottom: 20px;
+        }
+
+        p {
+            Font-size: 1.2rem;
+            Margin-bottom: 30px;
+
+        }
+
+        button {
+            Padding: 15px 30px;
+            Border: none;
+            Border-radius: 50px;
+            Background: #007bff;
+            Cursor: pointer;
+
+            a {
+                text-decoration: none;
+                color: white;
+                font-size: medium;
+                Padding: 15px 30px;
+            }
+        }
+
+        button:hover {
+            Background: #0056b3;
+        }
+    }
+
+    .services {
+        Padding: 40px 20px;
+        Text-align: center;
+
+        h3 {
+            Font-size: 2rem;
+            Margin-bottom: 20px;
+            Color: #0056b3;
+        }
+    }
+
+    .service-grid {
+        Display: grid;
+        Grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        Gap: 20px;
+        Margin-top: 20px;
+
+    }
+
+    .service {
+        Background: white;
+        Padding: 20px;
+        Border-radius: 8px;
+        Box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+
+        h4 {
+            Color: #003d80;
+            Margin-bottom: 10px;
+        }
+    }
+
+    .about,
+    .contact {
+        Padding: 40px 20px;
+        Text-align: center;
+    }
+
+    .about h3,
+    .contact h3 {
+        Color: #0056b3;
+        Font-size: 2rem;
+        Margin-bottom: 20px;
+    }
+
+    .contact {
+        form {
+            Max-width: 500px;
+            Margin: auto;
+            Text-align: left;
+
+        }
+
+        label {
+            Display: block;
+            Margin: 10px 0 5px;
+
+        }
+
+        button {
+            Padding: 12px 25px;
+            Border: none;
+            Border-radius: 5px;
+            Background: #007bff;
+            Color: white;
+            Cursor: pointer;
+        }
+
+        button:hover {
+            Background: #0056b3;
+        }
+    }
+
+    .contact input,
+    .contact textarea {
+        Width: 100%;
+        Padding: 10px;
+        Margin-bottom: 15px;
+        Border: 1px solid #ccc;
+        Border-radius: 5px;
+    }
+
+    footer {
+        Background: #003d80;
+        Color: white;
+        Text-align: center;
+        Padding: 15px;
+        Margin-top: 30px;
+    }
+}

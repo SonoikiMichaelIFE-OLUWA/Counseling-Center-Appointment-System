@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Clarity Counsel - Appointment</title>
+</head>
+<link rel="stylesheet" href="style.css">
+
+<body>
+    <div class="clarityCounsel">
+        <div>
+            <nav>
+                <h4>Clarity Counsel</h4>
+            </nav>
+            <header>
+                <h1 class="center">
+                    <span>
+                        <span>C</span><span>l</span><span>a</span><span>r</span><span>i</span><span>t</span><span>y</span>
+                        <span>C</span><span>o</span><span>u</span><span>n</span><span>s</span><span>e</span><span>l</span>
+                    </span>
+                </h1>
+            </header>
+            <div class="container">
+                <div>
+                    <p>Step 1</p>
+                    <ul>
+                        <li>Select the date and time of the session.</li>
+                        <!-- <li>Indicate the duration of the session.</li>
+                        <li>You're free to choose the counselor of your choice at whichever time is preferable.</li>
+                        <li>Choose whichever type of counseling (Individual, Couples, Family, etc.).</li>
+                        <li>After booking, a summary of your selected session details and cost will be reviewed.</li> -->
+                    </ul>
+                    <label for="">Choose the day of your choice</label> <br>
+                    <input id="sessionDate" type="date">
+                    <span></span> <br>
+                    <label for="">Choose the time of your choice</label> <br>
+                    <input id="sessionTime" type="time">
+                    <span></span>
+                    <!-- <label for="">To</label> <br>
+                    <input id="sessionTime2" type="time">
+                    <span></span> -->
+                </div>
+                <div>
+                    <p>Step 2</p>
+                    <ul>
+                        <!-- <li>Select the date and time of the session.</li> -->
+                        <li>Indicate the duration of the session.</li>
+                        <!-- <li>You're free to choose the counselor of your choice at whichever time is preferable.</li>
+                        <li>Choose whichever type of counseling (Individual, Couples, Family, etc.).</li>
+                        <li>After booking, a summary of your selected session details and cost will be reviewed.</li> -->
+                    </ul>
+                    <label for="">How long do you wish the session should take?</label> <br>
+                    <select name="" id="sessionPeriod">
+                        <option value="">Session Period</option>
+                        <option value="30">30 minutes</option>
+                        <option value="60">60 minutes</option>
+                        <option value="90">90 minutes</option>
+                        <option value="120">120 minutes</option>
+                    </select>
+                    <span></span>
+                </div>
+                <div>
+                    <p>Step 3</p>
+                    <ul>
+                        <!-- <li>Select the date and time of the session.</li> -->
+                        <!-- <li>Indicate the duration of the session.</li> -->
+                        <li>You're free to choose the counselor of your choice at whichever time is preferable.</li>
+                        <!-- <li>Choose whichever type of counseling (Individual, Couples, Family, etc.).</li>
+                        <li>After booking, a summary of your selected session details and cost will be reviewed.</li> -->
+                    </ul>
+                    <label for="">Choose the counselor of your choice</label> <br>
+                    <select name="" id="counselor">
+                        <option value="">Available Conselors</option>
+                        <option value="Johnson">Johnson</option>
+                        <option value="Mary">Mary</option>
+                        <option value="Jude">Jude</option>
+                        <option value="Gabriel">Gabriel</option>
+                    </select>
+                    <span></span>
+                </div>
+                <div>
+                    <p>Step 4</p>
+                    <ul>
+                        <!-- <li>Select the date and time of the session.</li> -->
+                        <!-- <li>Indicate the duration of the session.</li> -->
+                        <!-- <li>You're free to choose the counselor of your choice at whichever time is preferable.</li> -->
+                        <li>Choose whichever type of counseling (Individual, Couples, Family, etc.).</li>
+                        <!-- <li>After booking, a summary of your selected session details and cost will be reviewed.</li> -->
+                    </ul>
+                    <label for="">The types of counseling service</label> <br>
+                    <select name="" id="counselingService">
+                        <option value="">Counseling</option>
+                        <option value="Individual">Individual</option>
+                        <option value="Couples">Couples</option>
+                        <option value="Family">Family</option>
+                        <option value="Group">Group</option>
+                    </select>
+                    <span></span>
+                </div>
+                <div>
+                    <!-- <label for="">All fields should be field with thier appropriate answers</label> -->
+                     <div>
+                        <button type="submit" id="submit">Submit</button> 
+                     </div>
+                     <div>
+                        <a href="homePage.html">Go back</a>
+                     </div>
+
+                </div>
+                <div id="details">
+
+                </div>
+            </div>
+        </div>
+        <footer>
+            <h4>Clarity Counsel</h4>
+
+        </footer>
+    </div>
+
+</body>
+<script src="bookingSite.js"></script>
+
+</html>

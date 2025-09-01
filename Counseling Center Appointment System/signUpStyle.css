@@ -1,0 +1,107 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.banner {
+    background-image: linear-gradient(rgba(0, 0, 0, .9)), url(./images/Web_ExpressionsCounselling_Talk-Therapy-Port-Moody-North-Vancouver-Pitt-Meadows-1024x595.jpg);
+    min-height: 100vh;
+    width: 100%;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+    div {
+        margin: 20px auto;
+        background-color: rgba(0, 140, 255, 0.168);
+        padding: 20px;
+        max-height: 95vh;
+        border-radius: 10px;
+        max-width: 60%;
+        min-width: 45%;
+        color: white;
+
+        h3 {
+            text-align: center;
+            Font-weight: 100;
+            margin: 5px;
+
+            span {
+                font-size: 35px;
+                Font-weight: 600;
+                color: rgb(0, 38, 255);
+            }
+
+            span:hover {
+                color: white;
+            }
+        }
+
+        label {
+            margin-bottom: 5px;
+            margin-left: 15px;
+            font-size: 11px;
+        }
+
+        input {
+            width: 100%;
+            outline: none;
+            border: none;
+            background-color: rgba(1, 96, 174, 0.322);
+            padding: 10px 15px;
+            border-radius: 50px;
+            margin-top: 5px;
+            color: white;
+        }
+
+        p {
+            font-size: small;
+            margin-left: 15px;
+
+            a {
+                text-decoration: none;
+                color: rgb(140, 0, 140);
+            }
+
+            a:hover {
+                color: rgb(163, 0, 212);
+            }
+        }
+
+        button {
+            background-color: transparent;
+            color: white;
+            padding: 8px 20px;
+            border-radius: 50px;
+            margin: 1px 5px;
+            margin-right: 10px;
+            border: 1px solid rgb(1, 96, 174);
+            cursor: pointer;
+            justify-self: end;
+            display: flex;
+            outline: none;
+        }
+
+        button:hover {
+            transition-duration: 500ms;
+            padding: 9px 22px;
+            margin: 0px 5px;
+            margin-right: 7px;
+            background-color: rgba(1, 96, 174, 0.322);
+        }
+
+        button:active {
+            background-color: rgb(1, 96, 174);
+        }
+        span{
+            font-size: x-small;
+            color: red;
+            margin-left: 15px;
+        }
+    }
+}
